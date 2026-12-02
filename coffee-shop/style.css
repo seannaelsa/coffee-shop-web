@@ -1,0 +1,136 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f1e8;
+    color: #3e2723;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #3e2723;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+/* Home Section */
+.hero {
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ), url("https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+}
+
+button {
+    background-color: #b47b50;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #8d5d3b;
+}
+
+/* Menu Section */
+#menu {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card p {
+    padding: 0 10px;
+}
+
+.card h4 {
+    color: #a05c32;
+}
+
+/* About Section */
+#about {
+    background-color: #ead9c5;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Contact Section */
+#contact {
+    text-align: center;
+    padding: 40px;
+}
+
+/* Footer */
+footer {
+    background-color: #3e2723;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Small-screen layout */
+@media (max-width: 600px) {
+    header {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero {
+        padding: 85px 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    #about, #contact {
+        padding: 30px 20px;
+    }
+}
